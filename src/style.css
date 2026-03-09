@@ -3,11 +3,11 @@
   --bg: #070707;
   --surface: rgba(255, 255, 255, 0.05);
   --surface-strong: rgba(255, 255, 255, 0.08);
-  --border: rgba(255, 248, 239, 0.12);
-  --text: #f4f0e8;
-  --muted: rgba(244, 240, 232, 0.66);
-  --accent: #e3aa74;
-  --accent-strong: #f2c59a;
+  --border: rgba(180, 200, 230, 0.12);
+  --text: #e8ecf4;
+  --muted: rgba(210, 218, 235, 0.66);
+  --accent: #7a9cc6;
+  --accent-strong: #9db8e0;
   --shadow: 0 30px 90px rgba(0, 0, 0, 0.35);
   --display: 'Bricolage Grotesque', sans-serif;
   --serif: 'Noto Serif SC', serif;
@@ -92,8 +92,8 @@ button, a { color: inherit; }
   width: 12px;
   height: 12px;
   border-radius: 999px;
-  background: radial-gradient(circle at 30% 30%, #fff6ea, #d28c52 70%, #5f3213 100%);
-  box-shadow: 0 0 20px rgba(227, 170, 116, 0.5);
+  background: radial-gradient(circle at 30% 30%, #e8eef8, #7a9cc6 70%, #2a3a5c 100%);
+  box-shadow: 0 0 20px rgba(122, 156, 198, 0.5);
 }
 
 .brand-text,
@@ -161,9 +161,9 @@ button, a { color: inherit; }
 }
 
 .button-primary {
-  background: linear-gradient(135deg, var(--accent-strong), #b87442);
-  color: #140d08;
-  box-shadow: 0 18px 44px rgba(227, 170, 116, 0.22);
+  background: linear-gradient(135deg, var(--accent-strong), #5a7ea8);
+  color: #0a0e14;
+  box-shadow: 0 18px 44px rgba(122, 156, 198, 0.22);
 }
 
 .button-secondary {

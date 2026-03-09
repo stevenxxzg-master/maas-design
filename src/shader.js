@@ -135,7 +135,7 @@ vec3 fog(vec3 ro, vec3 rd, vec3 col, float ds)
     const float b= 1.;
     float den = 0.3*exp(-ro.y*b)*(1.0-exp( -ds*rd.y*b ))/rd.y;
     float sdt = max(dot(rd, lgt), 0.);
-    vec3  fogColor  = mix(vec3(0.5,0.2,0.15)*1.2, vec3(1.1,0.6,0.45)*1.3, pow(sdt,2.0)+mx*0.5);
+    vec3  fogColor  = mix(vec3(0.12,0.14,0.22)*1.2, vec3(0.3,0.35,0.5)*1.3, pow(sdt,2.0)+mx*0.5);
     return mix( col, fogColor, clamp(den + mx,0.,1.) );
 }
 
@@ -150,9 +150,9 @@ vec3 scatter(vec3 ro, vec3 rd)
     float hori = (linstep(-1500., 0.0, dtp) - linstep(11., 500., dtp))*1.;
     hori *= pow(sd,.04);
     vec3 col = vec3(0);
-    col += pow(hori, 200.)*vec3(1.0, 0.7,  0.5)*3.;
-    col += pow(hori, 25.)* vec3(1.0, 0.5,  0.25)*.3;
-    col += pow(hori, 7.)* vec3(1.0, 0.4, 0.25)*.8;
+    col += pow(hori, 200.)*vec3(0.7, 0.8, 1.0)*2.5;
+    col += pow(hori, 25.)* vec3(0.4, 0.5, 0.8)*.3;
+    col += pow(hori, 7.)* vec3(0.3, 0.4, 0.6)*.6;
     return col;
 }
 
@@ -175,7 +175,7 @@ vec3 stars(in vec3 p)
         vec2 rn = nmzHash33(id).xy;
         float c2 = 1.-smoothstep(0.,.6,length(q));
         c2 *= step(rn.x,.0005+i*i*0.001);
-        c += c2*(mix(vec3(1.0,0.49,0.1),vec3(0.75,0.9,1.),rn.y)*0.25+0.75);
+        c += c2*(mix(vec3(0.6,0.7,1.0),vec3(0.85,0.9,1.),rn.y)*0.25+0.75);
         p *= 1.4;
     }
     return c*c*.7;
@@ -219,13 +219,13 @@ void main()
         float bac = clamp( dot( nor, normalize(vec3(-lgt.x,0.0,-lgt.z))), 0.0, 1.0 );
         float spe = pow(clamp( dot( reflect(rd,nor), lgt ), 0.0, 1.0 ),500.);
         float fre = pow( clamp(1.0+dot(nor,rd),0.0,1.0), 2.0 );
-        vec3 brdf = 1.*amb*vec3(0.10,0.11,0.12);
-        brdf += bac*vec3(0.15,0.05,0.04);
-        brdf += 2.3*dif*vec3(.9,0.4,0.25);
-        col = vec3(0.25,0.25,0.3);
+        vec3 brdf = 1.*amb*vec3(0.11,0.12,0.14);
+        brdf += bac*vec3(0.06,0.07,0.12);
+        brdf += 2.3*dif*vec3(0.45,0.5,0.65);
+        col = vec3(0.28,0.3,0.35);
         float crv = curv(pos, 2.)*1.;
         float crv2 = curv(pos, .4)*2.5;
-        col += clamp(crv*0.9,-1.,1.)*vec3(0.25,.6,.5);
+        col += clamp(crv*0.9,-1.,1.)*vec3(0.3,0.4,.6);
         col = col*brdf + col*spe*.1 +.1*fre*col;
         col *= crv*1.+1.;
         col *= crv2*1.+1.;
@@ -235,7 +235,7 @@ void main()
     col = mix(col,bg,smoothstep(FAR-150., FAR, rz));
     col += scatt;
 
-    col = pow( col, vec3(0.93,1.0,1.0) );
+    col = pow( col, vec3(1.0,0.97,0.93) );
     col = mix(col, smoothstep(0.,1.,col), 0.2);
     col *= pow( 16.0*q.x*q.y*(1.0-q.x)*(1.0-q.y), 0.1)*0.9+0.1;
 
