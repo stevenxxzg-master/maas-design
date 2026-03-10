@@ -9,11 +9,11 @@ export function createRollingBalls(heightAt, peaks) {
   const balls = []
 
   const ballConfigs = [
-    { peakIndex: 0, color: 0x6c5ce7, emissive: 0x6c5ce7, radius: 0.25, speed: 0.15, spiralRadius: 6, startAngle: 0 },
-    { peakIndex: 1, color: 0x00d2d3, emissive: 0x00d2d3, radius: 0.2, speed: 0.12, spiralRadius: 5, startAngle: Math.PI * 0.5 },
-    { peakIndex: 2, color: 0xe17055, emissive: 0xe17055, radius: 0.22, speed: 0.18, spiralRadius: 5.5, startAngle: Math.PI },
-    { peakIndex: 0, color: 0xa29bfe, emissive: 0xa29bfe, radius: 0.18, speed: 0.1, spiralRadius: 7, startAngle: Math.PI * 1.5 },
-    { peakIndex: 3, color: 0xffeaa7, emissive: 0xffeaa7, radius: 0.15, speed: 0.2, spiralRadius: 4, startAngle: Math.PI * 0.3 },
+    { peakIndex: 0, color: 0x7a8290, emissive: 0x7a8290, radius: 0.25, speed: 0.15, spiralRadius: 6, startAngle: 0 },
+    { peakIndex: 1, color: 0x8ec4c8, emissive: 0x8ec4c8, radius: 0.2, speed: 0.12, spiralRadius: 5, startAngle: Math.PI * 0.5 },
+    { peakIndex: 2, color: 0xa0887a, emissive: 0xa0887a, radius: 0.22, speed: 0.18, spiralRadius: 5.5, startAngle: Math.PI },
+    { peakIndex: 0, color: 0x9ea5b4, emissive: 0x9ea5b4, radius: 0.18, speed: 0.1, spiralRadius: 7, startAngle: Math.PI * 1.5 },
+    { peakIndex: 3, color: 0xc8c4b0, emissive: 0xc8c4b0, radius: 0.15, speed: 0.2, spiralRadius: 4, startAngle: Math.PI * 0.3 },
   ]
 
   for (const config of ballConfigs) {
@@ -94,9 +94,9 @@ export function createTrailParticles() {
     positions[i * 3] = 0
     positions[i * 3 + 1] = -100 // hidden initially
     positions[i * 3 + 2] = 0
-    colors[i * 3] = 0.42
-    colors[i * 3 + 1] = 0.36
-    colors[i * 3 + 2] = 0.91
+    colors[i * 3] = 0.48
+    colors[i * 3 + 1] = 0.51
+    colors[i * 3 + 2] = 0.58
     sizes[i] = 0
     lifetimes[i] = 0
   }

@@ -25,35 +25,6 @@ app.innerHTML = `
 
     <main>
       <section class="hero" id="hero">
-        <div class="hero-copy">
-          <p class="eyebrow">MaaS / Model as a Service</p>
-          <h1>
-            Route every
-            <span>model call</span>
-            with unstoppable momentum.
-          </h1>
-          <p class="lede">
-            Unified API gateway for 300+ LLMs. Smart routing, automatic failover, cost optimization — one endpoint to rule them all.
-          </p>
-          <div class="cta-row">
-            <a class="button button-primary" href="#capabilities">Start Routing</a>
-            <a class="button button-secondary" href="#ritual">Explore</a>
-          </div>
-          <div class="metrics" aria-label="Key metrics">
-            <article>
-              <strong>300+</strong>
-              <span>Unified model endpoints</span>
-            </article>
-            <article>
-              <strong>40%</strong>
-              <span>Cost reduction via smart routing</span>
-            </article>
-            <article>
-              <strong>24/7</strong>
-              <span>Failover across providers</span>
-            </article>
-          </div>
-        </div>
       </section>
 
       <section class="marquee" aria-label="Capability highlights">

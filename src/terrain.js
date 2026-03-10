@@ -48,10 +48,10 @@ export function createMountainTerrain() {
 
   // Color vertices based on height
   const colors = new Float32Array(positions.count * 3)
-  const colorLow = new THREE.Color(0x1a1a2e)
-  const colorMid = new THREE.Color(0x3d2c6e)
-  const colorHigh = new THREE.Color(0x6c5ce7)
-  const colorPeak = new THREE.Color(0xa29bfe)
+  const colorLow = new THREE.Color(0x18191e)
+  const colorMid = new THREE.Color(0x363a48)
+  const colorHigh = new THREE.Color(0x5c6270)
+  const colorPeak = new THREE.Color(0x9ba2b0)
 
   let maxY = 0
   for (let i = 0; i < positions.count; i++) {

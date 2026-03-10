@@ -23,7 +23,7 @@ export function createAmbientParticles() {
   geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3))
 
   const material = new THREE.PointsMaterial({
-    color: 0x6c5ce7,
+    color: 0x6a7080,
     size: 0.06,
     transparent: true,
     opacity: 0.4,
@@ -66,7 +66,7 @@ export function createAmbientParticles() {
  */
 export function createGridLines(heightAt) {
   const group = new THREE.Group()
-  const gridColor = 0x2d1b69
+  const gridColor = 0x282c38
   const lineMaterial = new THREE.LineBasicMaterial({
     color: gridColor,
     transparent: true,
